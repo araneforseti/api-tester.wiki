@@ -1,0 +1,1 @@
+This module uses an injection library with common injection issues and calls the API with them in various fields. It records any responses received other than the ```bad_request_response``` or ```expected_response```.
