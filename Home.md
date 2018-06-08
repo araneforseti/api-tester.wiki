@@ -8,10 +8,10 @@ Under construction - many links don't work
 
 # Detailed Guides
 
-* [Definition](https://github.com/araneforseti/api-tester/wiki/Definition)
+* Definition
     * [Fields](https://github.com/araneforseti/api-tester/wiki/Fields)
     * [Methods](https://github.com/araneforseti/api-tester/wiki/Methods)
-* [Modules](https://github.com/araneforseti/api-tester/wiki/Modules)
+* Modules
     * [Extra Verbs](https://github.com/araneforseti/api-tester/wiki/Extra_Verbs)
     * [Format](https://github.com/araneforseti/api-tester/wiki/Format)
     * [Good Case](https://github.com/araneforseti/api-tester/wiki/Good_Case)
