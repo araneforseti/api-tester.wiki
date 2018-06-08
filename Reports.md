@@ -1,0 +1,1 @@
+Currently reports are printed straight to standard out. If you want to do something else, you can make your own reporter
