@@ -1,0 +1,1 @@
+This module attempts to send improperly formatted requests to the API and records any response which does not fit the ```bad_request_response``` endpoint definition
