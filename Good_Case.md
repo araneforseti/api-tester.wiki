@@ -1,0 +1,1 @@
+This module calls the API with all the default values and compares the response to the defined response.
