@@ -1,0 +1,1 @@
+This module simulates typos in the various endpoints and records any response where it does not receive the defined ```not_found_response```
