@@ -1,0 +1,1 @@
+This module makes the first call it finds on the endpoints and checks the header information to ensure no server info is being sent out
